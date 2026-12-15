@@ -147,6 +147,7 @@ The project demonstrates practical experience with:
 
 ## Lessons Learned
 
+Figured out that EC2 wasn't connecting as I had a cookie blocker extension installed on my browser.
 This deployment provided hands-on experience troubleshooting cloud connectivity, configuring AWS inbound rules, understanding VPC networking, and connecting a custom domain to a cloud-hosted web server.
 
 
